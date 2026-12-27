@@ -29,6 +29,6 @@ Verwendet werden Python mit pandas, NumPy und Matplotlib, für die Vorstudie zus
 
 ## Daten
 
-Die Messdaten der Giesserei (ADEV) und des Schulhauses Neuhegi (Stadtwerk Winterthur), die Restwerttabelle der Dachanlage sowie die Pläne der GESEWO sind vertraulich und nicht in diesem Repository enthalten. Die Notebooks lassen sich deshalb ohne diese Daten nicht vollständig ausführen.
+Die Messdaten der Giesserei (GESEWO, Stadtwerk Winterthur), die Produktionsdaten der Dachanlage (ADEV) und die Daten des Schulhauses Neuhegi (Stadtwerk Winterthur), die Restwerttabelle der Dachanlage sowie die Pläne der GESEWO sind vertraulich und nicht in diesem Repository enthalten. Die Notebooks lassen sich deshalb ohne diese Daten nicht vollständig ausführen.
 
 Öffentlich verfügbar sind die Wetterdaten der MeteoSchweiz-Station Kloten (SwissMetNet, Open Data) und die Gebäudedaten aus swissBUILDINGS3D (swisstopo).
